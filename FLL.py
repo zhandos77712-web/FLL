@@ -148,7 +148,7 @@ with tab1:
                             genai.configure(api_key=GEMINI_API_KEY)
                             
                             # Вызов нейросети (работаем с бесплатной 1.5-flash)
-                            model = genai.GenerativeModel('gemini-1.5-flash')
+                            model = genai.GenerativeModel('gemini-1.5-flash-latest')
                             prompt = """
                             Ты эксперт-археолог и историк. Составь подробный отчет об этой посуде или артефакте на фото.
                             Используй четкую структуру с эмодзи:
